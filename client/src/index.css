@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  }
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased selection:bg-brand-500 selection:text-white;
+    background-image: radial-gradient(circle at top right, #f3e8ff 0%, transparent 40%),
+                      radial-gradient(circle at bottom left, #ccfbf1 0%, transparent 40%);
+    background-attachment: fixed;
+    min-height: 100vh;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed active:scale-95;
+  }
+  .btn-primary {
+    @apply btn bg-gradient-to-r from-brand-500 to-brand-600 text-white shadow-md shadow-brand-500/20 hover:shadow-lg hover:shadow-brand-500/40 hover:-translate-y-0.5 focus:ring-brand-500;
+  }
+  .btn-secondary {
+    @apply btn bg-white/80 backdrop-blur-md text-slate-700 border border-slate-200/50 shadow-sm hover:bg-slate-50 focus:ring-brand-500 hover:border-slate-300;
+  }
+  .btn-danger {
+    @apply btn bg-gradient-to-r from-red-500 to-red-600 text-white shadow-md shadow-red-500/20 hover:shadow-lg hover:shadow-red-500/40 hover:-translate-y-0.5 focus:ring-red-500;
+  }
+  .btn-ghost {
+    @apply btn text-slate-600 hover:bg-slate-100 focus:ring-slate-400;
+  }
+  .input {
+    @apply w-full rounded-xl border border-slate-200 bg-white/50 backdrop-blur-sm px-4 py-2.5 text-sm shadow-sm transition-all focus:border-brand-500 focus:bg-white focus:outline-none focus:ring-4 focus:ring-brand-500/10;
+  }
+  .label {
+    @apply block text-sm font-semibold text-slate-700 mb-1.5;
+  }
+  .card {
+    @apply bg-white/80 backdrop-blur-xl rounded-2xl shadow-sm border border-white/60 transition-all duration-300;
+  }
+  .badge {
+    @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-semibold tracking-wide border;
+  }
+  .badge-todo { @apply badge bg-slate-50 text-slate-600 border-slate-200; }
+  .badge-progress { @apply badge bg-brand-50 text-brand-700 border-brand-200; }
+  .badge-done { @apply badge bg-emerald-50 text-emerald-700 border-emerald-200; }
+  .badge-low { @apply badge bg-slate-50 text-slate-600 border-slate-200; }
+  .badge-medium { @apply badge bg-amber-50 text-amber-700 border-amber-200; }
+  .badge-high { @apply badge bg-red-50 text-red-700 border-red-200; }
+  .badge-admin { @apply badge bg-accent-50 text-accent-700 border-accent-200; }
+  .badge-owner { @apply badge bg-indigo-50 text-indigo-700 border-indigo-200; }
+  .badge-member { @apply badge bg-slate-50 text-slate-600 border-slate-200; }
+  
+  .glass-panel {
+    @apply bg-white/60 backdrop-blur-xl border border-white shadow-xl shadow-slate-200/50 rounded-3xl;
+  }
+}
