@@ -128,7 +128,7 @@ Railway serves the entire stack from **one service** — Express serves the Reac
    - Install client deps → `vite build` produces `client/dist/`
    - Install server deps → starts Express which also serves `client/dist/`
 
-6. **Seed the production database** (one-time). In Railway → your service → **Settings** → **Deploy** → or open a shell (Railway CLI):
+6. **Seed the production database** (one-time):
    ```bash
    railway run npm run seed
    ```
